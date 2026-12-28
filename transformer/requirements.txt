@@ -1,0 +1,9 @@
+torch>=2.4
+transformers==4.48.3
+sentencepiece==0.2.0
+protobuf
+tiktoken
+pandas
+numpy
+scikit-learn
+tokenizers

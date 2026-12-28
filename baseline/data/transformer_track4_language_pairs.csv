@@ -1,0 +1,4 @@
+language_pair,model,aggregation,weighted_f1,hard_cons
+en-es,mDeBERTa-v3-base,3-seed ensemble,0.763,0.801
+en-eu,mDeBERTa-v3-base,3-seed ensemble,0.739,0.778
+es-eu,mDeBERTa-v3-base,3-seed ensemble,0.731,0.774

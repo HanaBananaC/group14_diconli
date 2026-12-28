@@ -1,0 +1,44 @@
+=== Track 1 驗證紀錄 ===
+Train 總筆數: 3042 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Train 語言組合分布: {'en↔en': 3042}
+Train 標籤分布: {'FORWARD_ENTAILMENT': 881, 'BACKWARD_ENTAILMENT': 881, 'EQUIVALENCE': 802, 'NEGATIVE_OTHER': 478}
+Train 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 478
+Dev 總筆數: 660 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Dev 語言組合分布: {'en↔en': 660}
+Dev 標籤分布: {'FORWARD_ENTAILMENT': 190, 'BACKWARD_ENTAILMENT': 190, 'EQUIVALENCE': 174, 'NEGATIVE_OTHER': 106}
+Dev 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 106
+Data Leakage (Train/Dev 重疊 pair_id 數): 0
+-------------------------------------------------------
+=== Track 2 驗證紀錄 ===
+Train 總筆數: 3042 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Train 語言組合分布: {'es↔es': 3042}
+Train 標籤分布: {'FORWARD_ENTAILMENT': 881, 'BACKWARD_ENTAILMENT': 881, 'EQUIVALENCE': 802, 'NEGATIVE_OTHER': 478}
+Train 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 478
+Dev 總筆數: 660 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Dev 語言組合分布: {'es↔es': 660}
+Dev 標籤分布: {'FORWARD_ENTAILMENT': 190, 'BACKWARD_ENTAILMENT': 190, 'EQUIVALENCE': 174, 'NEGATIVE_OTHER': 106}
+Dev 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 106
+Data Leakage (Train/Dev 重疊 pair_id 數): 0
+-------------------------------------------------------
+=== Track 3 驗證紀錄 ===
+Train 總筆數: 3042 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Train 語言組合分布: {'eu↔eu': 3042}
+Train 標籤分布: {'FORWARD_ENTAILMENT': 881, 'BACKWARD_ENTAILMENT': 881, 'EQUIVALENCE': 802, 'NEGATIVE_OTHER': 478}
+Train 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 478
+Dev 總筆數: 660 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Dev 語言組合分布: {'eu↔eu': 660}
+Dev 標籤分布: {'FORWARD_ENTAILMENT': 190, 'BACKWARD_ENTAILMENT': 190, 'EQUIVALENCE': 174, 'NEGATIVE_OTHER': 106}
+Dev 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 106
+Data Leakage (Train/Dev 重疊 pair_id 數): 0
+-------------------------------------------------------
+=== Track 4 驗證紀錄 ===
+Train 總筆數: 18252 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Train 語言組合分布: {'en↔es': 6084, 'en↔eu': 6084, 'es↔eu': 6084}
+Train 標籤分布: {'FORWARD_ENTAILMENT': 5286, 'BACKWARD_ENTAILMENT': 5286, 'EQUIVALENCE': 4812, 'NEGATIVE_OTHER': 2868}
+Train 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 2868
+Dev 總筆數: 3960 | 缺失值: {'instance_id': 0, 'pair_id': 0, 'text1': 0, 'text2': 0, 'label': 0} | 重複值: 0
+Dev 語言組合分布: {'en↔es': 1320, 'en↔eu': 1320, 'es↔eu': 1320}
+Dev 標籤分布: {'FORWARD_ENTAILMENT': 1140, 'BACKWARD_ENTAILMENT': 1140, 'EQUIVALENCE': 1044, 'NEGATIVE_OTHER': 636}
+Dev 缺少 reverse_pair_id（應全為 NEGATIVE_OTHER）: 636
+Data Leakage (Train/Dev 重疊 pair_id 數): 0
+-------------------------------------------------------
